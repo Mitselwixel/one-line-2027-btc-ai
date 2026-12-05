@@ -47,7 +47,27 @@ The line:
 
 ## Kit checks
 
-(To be filled after running the kit's local checks.)
+Run 6 Dec 2026 ~00:42 WIB, from the unpacked kit
+(`u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f-kit`):
+
+- `node cli/makefun.mjs check --repo <entry> --commit ddc49a4...`:
+  **4 passed, 1 failed, 14 skipped, 5 checked at submission.**
+  - PASS: competition_open (now between opening 2026-12-05T17:21:28Z
+    and deadline 2026-12-06T17:25:00Z), snapshot (5 files, 6,751 bytes,
+    within caps), license_osi (MIT, OSI-approved), entrypoint
+    (main.py selects python3.13, accepted).
+  - FAIL: transcripts_present — no transcripts uploaded. EXPECTED at
+    build stage: the transcript bundle is made top-level after this
+    report (bundle + submit are not the builder's job).
+  - At submission (all verifiable now): repo_public (repo is public),
+    repo_owner (.makefun/owner.json with the account wallet is in the
+    pushed commit), repo_created_after_open (repo created
+    2026-12-05T17:38:03Z, after opening 17:21:28Z), commit_in_repo
+    (ddc49a4... pushed, commit page returns 200), duplicate_snapshot
+    (own fresh work).
+- `grade-local`: NOT available for this competition — program/v1 scorer
+  is not published in the kit; the server grades it. Local run of
+  main.py (twice, byte-identical) stands in as the run check.
 
 ## Files
 
